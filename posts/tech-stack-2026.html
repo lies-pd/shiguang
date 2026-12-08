@@ -1,0 +1,176 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN" data-theme="tech">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的 2026 技术栈清单 · 拾光集</title>
+<meta name="description" content="不追热点，只留每天真正在用的工具。一份带注释的技术栈清单，以及每样东西留下与离开的理由。">
+<meta name="theme-color" content="#05060c">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('sg-theme');if(t&&['tech','classic','minimal'].indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="拾光集 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M11.4 2.6l1.75 5.05 5.05 1.75-5.05 1.75L11.4 16.2l-1.75-5.05L4.6 9.4l5.05-1.75z"/><circle cx="18.4" cy="18.4" r="2.1"/></svg>
+      </span>
+      <span class="brand-text">拾光集<em>SHIGUANG</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">首页</a>
+      <a class="nav-link" href="../posts.html">文章</a>
+      <a class="nav-link" href="../about.html">关于</a>
+    </nav>
+
+    <div class="theme-switch" role="group" aria-label="视觉风格">
+      <button class="theme-btn" type="button" data-theme-set="tech" aria-pressed="false" aria-label="科技风" title="科技风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="1.6"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></svg>
+      </button>
+      <button class="theme-btn" type="button" data-theme-set="classic" aria-pressed="false" aria-label="古风" title="古风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3.4c3.6 4.4 5.6 7.4 5.6 10.1a5.6 5.6 0 0 1-11.2 0c0-2.7 2-5.7 5.6-10.1z"/><path d="M9.6 14.2c.4 1.5 1.4 2.3 2.9 2.4"/></svg>
+      </button>
+      <button class="theme-btn" type="button" data-theme-set="minimal" aria-pressed="false" aria-label="简约风" title="简约风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="7.2"/></svg>
+      </button>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <header class="article-head">
+      <span class="eyebrow">Notes · 前端与工具</span>
+      <h1>我的 2026 技术栈清单</h1>
+      <div class="article-meta">
+        <time datetime="2026-10-06">2026.10.06</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span>约 6 分钟</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>工具 / 前端</span>
+      </div>
+    </header>
+
+    <div class="article-layout">
+      <article class="prose">
+        <p class="lead">每年都有人写技术栈，每年也都有新的框架死掉。这份清单不预测未来，只记录 2026 年我每天真的在用的东西，以及它们留下的理由。</p>
+
+        <h2 id="rule">一条原则：能不用就不用</h2>
+        <p>技术选型最大的陷阱，是把「能用」当成「该用」。一个项目的依赖越多，半年后回来维护的成本就越高。所以我的默认选项永远是：<strong>标准库 &gt; 浏览器原生 &gt; 一个成熟的库 &gt; 一个框架 &gt; 一堆框架的组合。</strong></p>
+        <p>这个博客就是这条原则的产物：没有构建步骤，没有框架，没有 npm install。HTML、CSS、一点点原生 JavaScript，打开就能跑，十年后大概还能跑。</p>
+
+        <h2 id="daily">每天在用的</h2>
+        <table>
+          <thead>
+            <tr><th>工具</th><th>用途</th><th>留下的理由</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>VS Code</td><td>写代码</td><td>插件生态成熟，远程开发体验稳定</td></tr>
+            <tr><td>Git</td><td>版本管理</td><td>没有替代品</td></tr>
+            <tr><td>GitHub</td><td>托管与部署</td><td>Pages 免费，Actions 够用</td></tr>
+            <tr><td>Figma</td><td>界面设计</td><td>协作与标注一体，交付省事</td></tr>
+            <tr><td>Obsidian</td><td>笔记与草稿</td><td>纯 Markdown，数据在自己手里</td></tr>
+            <tr><td>Raycast</td><td>启动器</td><td>把每天重复的十次点击缩成两次</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="frontend">前端：回到平台本身</h2>
+        <p>这两年我越来越多地使用浏览器原生能力：<code>&lt;dialog&gt;</code> 做弹窗，<code>popover</code> 做菜单，<code>details</code> 做折叠，CSS 的 <code>:has()</code> 与容器查询替代一大半 JavaScript。它们没有学习成本之外的代价，也不会在明年停止维护。</p>
+        <p>需要框架的时候，我仍然优先选择能「渐进增强」的方案：服务端先输出可用的 HTML，JavaScript 只负责让它更顺手。页面在慢网络下也能读，这是底线，不是加分项。</p>
+        <pre><code>&lt;!-- 原生对话框，不需要任何依赖 --&gt;
+&lt;dialog id="dlg"&gt;
+  &lt;p&gt;一段说明文字。&lt;/p&gt;
+  &lt;form method="dialog"&gt;&lt;button&gt;知道了&lt;/button&gt;&lt;/form&gt;
+&lt;/dialog&gt;
+
+&lt;script&gt;
+  document.getElementById('dlg').showModal();
+&lt;/script&gt;</code></pre>
+
+        <h2 id="backend">后端与部署：越简单越安心</h2>
+        <p>静态站点优先。需要数据时，先考虑浏览器本地存储；再需要，就用一个轻量的 BaaS 或边缘函数。服务器能不开就不开——不是怕麻烦，是怕它半夜挂掉。</p>
+        <ul>
+          <li><strong>托管：</strong>GitHub Pages，推送即发布，零配置。</li>
+          <li><strong>域名与证书：</strong>由平台托管，自动续期。</li>
+          <li><strong>监控：</strong>一个月看一次访问日志，足够。</li>
+        </ul>
+        <p>很多人觉得这样「不够工程化」。但一个小博客的核心指标是「能不能一直开着」，而不是「架构先不先进」。</p>
+
+        <h2 id="writing">写作：工具要隐身</h2>
+        <p>写作时最怕工具抢戏。我的流程极短：Obsidian 里写 Markdown，写完直接改成本站需要的 HTML 段落（因为不想引入构建步骤），提交，推送。</p>
+        <p>没有预览服务器、没有热更新、没有插件。少一层工具，就少一个分心的理由。</p>
+
+        <h2 id="drop">今年删掉的</h2>
+        <ul>
+          <li><strong>CSS 预处理器：</strong>原生变量和嵌套已经够用。</li>
+          <li><strong>自建评论系统：</strong>没人评论，还要维护数据库。</li>
+          <li><strong>访问统计脚本：</strong>加载慢、隐私争议大，收益不明。</li>
+          <li><strong>一堆「待读」工具：</strong>收藏不等于读过。</li>
+        </ul>
+
+        <h2 id="end">清单之外</h2>
+        <p>工具清单最容易变成一种消费主义：仿佛换了键盘就能写出好代码，换了笔记软件就能想清楚问题。可真正决定产出的，从来是坐下来做的那两个小时。</p>
+        <blockquote>
+          <p>好的技术栈，是让你忘记技术栈的那一种。</p>
+        </blockquote>
+        <div class="note">这份清单每年更新一次。如果明年我还在用同样的东西，那大概说明它们真的很好用。</div>
+      </article>
+
+      <aside class="article-aside">
+        <div class="aside-box">
+          <h4>本文目录</h4>
+          <ul>
+            <li><a href="#rule">一条原则</a></li>
+            <li><a href="#daily">每天在用的</a></li>
+            <li><a href="#frontend">前端</a></li>
+            <li><a href="#backend">后端与部署</a></li>
+            <li><a href="#writing">写作</a></li>
+            <li><a href="#drop">今年删掉的</a></li>
+          </ul>
+        </div>
+        <div class="aside-box">
+          <h4>标签</h4>
+          <div class="card-tags"><span class="tag">工具</span><span class="tag">前端</span><span class="tag">效率</span></div>
+        </div>
+        <div class="aside-box">
+          <h4>返回</h4>
+          <a class="back" href="../posts.html">← 全部文章</a>
+        </div>
+      </aside>
+    </div>
+
+    <nav class="post-nav" aria-label="文章导航">
+      <a href="less-is-more.html"><span>← 上一篇</span><b>少即是多：界面的留白哲学</b></a>
+      <a class="next" href="terminal-stars.html"><span>下一篇 →</span><b>在终端里种一片星海</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">拾光集<em>SHIGUANG</em></div>
+      <div style="margin-top:6px;font-size:12.5px;">© <span data-year>2026</span> 拾光集 · 用文字与代码搭建</div>
+    </div>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="../index.html">首页</a>
+      <a href="../posts.html">文章</a>
+      <a href="../about.html">关于</a>
+      <a href="https://github.com/lies-pd" data-github-link target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="to-top" type="button">回到顶部 ↑</button>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
+

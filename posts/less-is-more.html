@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN" data-theme="tech">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>少即是多：界面的留白哲学 · 拾光集</title>
+<meta name="description" content="删掉一个按钮，往往比加上十个功能更难。几条关于做减法的判断标准与失败教训。">
+<meta name="theme-color" content="#05060c">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('sg-theme');if(t&&['tech','classic','minimal'].indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="拾光集 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M11.4 2.6l1.75 5.05 5.05 1.75-5.05 1.75L11.4 16.2l-1.75-5.05L4.6 9.4l5.05-1.75z"/><circle cx="18.4" cy="18.4" r="2.1"/></svg>
+      </span>
+      <span class="brand-text">拾光集<em>SHIGUANG</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a class="nav-link" href="../index.html">首页</a>
+      <a class="nav-link" href="../posts.html">文章</a>
+      <a class="nav-link" href="../about.html">关于</a>
+    </nav>
+
+    <div class="theme-switch" role="group" aria-label="视觉风格">
+      <button class="theme-btn" type="button" data-theme-set="tech" aria-pressed="false" aria-label="科技风" title="科技风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="1.6"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></svg>
+      </button>
+      <button class="theme-btn" type="button" data-theme-set="classic" aria-pressed="false" aria-label="古风" title="古风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3.4c3.6 4.4 5.6 7.4 5.6 10.1a5.6 5.6 0 0 1-11.2 0c0-2.7 2-5.7 5.6-10.1z"/><path d="M9.6 14.2c.4 1.5 1.4 2.3 2.9 2.4"/></svg>
+      </button>
+      <button class="theme-btn" type="button" data-theme-set="minimal" aria-pressed="false" aria-label="简约风" title="简约风">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="7.2"/></svg>
+      </button>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <header class="article-head">
+      <span class="eyebrow">Essay · 界面设计</span>
+      <h1>少即是多：界面的留白哲学</h1>
+      <div class="article-meta">
+        <time datetime="2026-10-30">2026.10.30</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span>约 5 分钟</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>设计 / 极简</span>
+      </div>
+    </header>
+
+    <div class="article-layout">
+      <article class="prose">
+        <p class="lead">「这个功能很好，能不能也加上？」——每个做产品的人都听过这句话。加功能只要一次评审，删功能却要说服五个人。于是界面越来越满，直到没有人记得它最初为什么好看。</p>
+
+        <h2 id="cost">减法的代价被低估了</h2>
+        <p>增加一个按钮的成本，不只是开发时间。它占用了注意力的带宽，稀释了主操作的权重，还让下一次改版更难——因为每多一个元素，就多一条不能碰的线。</p>
+        <p>而删除的好处是复利的。每删掉一个不必要的元素，剩下的元素就自动获得更多空间、更高对比度、更清晰的层级。你什么都没做，页面却变好了。</p>
+
+        <h2 id="rules">我做减法时用的三条标准</h2>
+        <h3>一、它是否服务于当下这一步</h3>
+        <p>用户在某个页面上的任务只有一件：注册、下单、阅读，或者离开。任何不服务于这一步的元素，都应该被折叠、延后，或直接删掉。</p>
+        <p>最常见的反例是「帮助中心」入口。它看起来无害，但每一次出现都在暗示用户：你可能会遇到问题。放在页脚，比放在主按钮旁边好得多。</p>
+
+        <h3>二、删掉它，有没有人会真的找不到</h3>
+        <p>判断一个元素是否必要，不要问「有没有人用」，要问「删掉之后，有没有人会用不了」。前者永远有数据支持保留，后者才会逼你做出取舍。</p>
+        <blockquote>
+          <p>「有人可能会需要」是设计里最昂贵的六个字。</p>
+        </blockquote>
+
+        <h3>三、它是信息，还是装饰</h3>
+        <p>装饰不是罪，但装饰必须承认自己是装饰。一个渐变、一层阴影、一段动效，如果只是让页面「看起来更高级」，那就应该被严格控制数量——因为一旦所有地方都很高级，就没有地方高级了。</p>
+
+        <h2 id="fail">三次失败的减法</h2>
+        <p>当然，我也删错过。</p>
+        <ul>
+          <li><strong>删掉了保存提示。</strong>以为自动保存足够明显，结果用户反复点击保存按钮确认。</li>
+          <li><strong>删掉了面包屑。</strong>以为导航足够清楚，结果深层页面的返回率明显下降。</li>
+          <li><strong>把对比度压得太低。</strong>「高级灰」在设计师的显示器上很美，在户外阳光下几乎不可读。</li>
+        </ul>
+        <p>这三次教训的共同点是：我把「少」当成了目的，而它其实只是手段。真正的目标从来不是空，而是<em>清楚</em>。空只是清楚的副产品。</p>
+
+        <h2 id="scale">留白的尺度</h2>
+        <p>留白给少了，页面拥挤；给多了，页面松散。我的经验是：<strong>让相关的元素靠近，让无关的元素远离</strong>，间距的差距要大到一眼能看出来，而不是 8px 与 12px 这种「感觉差不多」的区别。</p>
+        <pre><code>/* 间距要有量级差，而不是微调 */
+--space-1: 4px;   /* 图标与文字 */
+--space-2: 12px;  /* 段落内 */
+--space-3: 28px;  /* 块之间 */
+--space-4: 72px;  /* 章节之间 */
+
+.section + .section { margin-top: var(--space-4); }</code></pre>
+        <p>当差距足够大，用户不需要思考就能感知结构。这时候哪怕没有分隔线、没有卡片、没有阴影，页面依然是清楚的。</p>
+
+        <h2 id="checklist">一份可以立刻用的清单</h2>
+        <ol>
+          <li>这个页面的主操作是哪一个？把它放大 1.5 倍，其他操作缩小。</li>
+          <li>有没有两个元素表达同一个意思？删掉一个。</li>
+          <li>有没有颜色、字号、圆角超过三种？收敛到三种以内。</li>
+          <li>把页面缩放到 50% 看，结构还清楚吗？不清楚就说明层级不够。</li>
+          <li>关掉所有装饰，页面还能用吗？能，再考虑要不要加回来。</li>
+        </ol>
+        <p>做完这五步，页面通常会「轻」很多。轻不是空，是每一克重量都放对了地方。</p>
+        <div class="note">本站的「简约风」就是这套标准的练习：去掉阴影、圆角、渐变，只留下字、线和大片空白。切换到它，你会发现内容反而更清楚了。</div>
+      </article>
+
+      <aside class="article-aside">
+        <div class="aside-box">
+          <h4>本文目录</h4>
+          <ul>
+            <li><a href="#cost">减法的代价</a></li>
+            <li><a href="#rules">三条标准</a></li>
+            <li><a href="#fail">三次失败</a></li>
+            <li><a href="#scale">留白的尺度</a></li>
+            <li><a href="#checklist">实践清单</a></li>
+          </ul>
+        </div>
+        <div class="aside-box">
+          <h4>标签</h4>
+          <div class="card-tags"><span class="tag">设计</span><span class="tag">极简</span><span class="tag">思考</span></div>
+        </div>
+        <div class="aside-box">
+          <h4>返回</h4>
+          <a class="back" href="../posts.html">← 全部文章</a>
+        </div>
+      </aside>
+    </div>
+
+    <nav class="post-nav" aria-label="文章导航">
+      <a href="ink-and-pixel.html"><span>← 上一篇</span><b>笔墨与像素之间</b></a>
+      <a class="next" href="tech-stack-2026.html"><span>下一篇 →</span><b>我的 2026 技术栈清单</b></a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">拾光集<em>SHIGUANG</em></div>
+      <div style="margin-top:6px;font-size:12.5px;">© <span data-year>2026</span> 拾光集 · 用文字与代码搭建</div>
+    </div>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="../index.html">首页</a>
+      <a href="../posts.html">文章</a>
+      <a href="../about.html">关于</a>
+      <a href="https://github.com/lies-pd" data-github-link target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="to-top" type="button">回到顶部 ↑</button>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
+

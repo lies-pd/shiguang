@@ -151,8 +151,8 @@ html[data-theme="classic"] body::before {
   background:
     radial-gradient(1200px 600px at 50% -10%, #fbf3e2, transparent 70%),
     radial-gradient(900px 900px at 100% 100%, rgba(168, 52, 42, .05), transparent 60%),
-    repeating-linear-gradient(0deg, rgba(140, 110, 70, .05) 0 1px, transparent 1px 3px),
-    repeating-linear-gradient(90deg, rgba(140, 110, 70, .04) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(0deg, rgba(140, 110, 70, .035) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(140, 110, 70, .028) 0 1px, transparent 1px 5px),
     var(--bg);
 }
 
@@ -1342,8 +1342,12 @@ html[data-theme="minimal"] .prose pre { background: #141414; border-color: #1414
   .nav-link.is-active { color: var(--accent); }
   .nav-toggle { display: grid; }
   .theme-btn { width: 31px; }
+  .hero-art { display: none; }
   .section { padding: 60px 0; }
-  .stats { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stat { padding: 16px 14px; }
+  .stat span { font-size: 9px; letter-spacing: .04em; }
+  .stat b { font-size: 22px; }
   .post-nav { grid-template-columns: 1fr; }
   .post-nav .next { text-align: left; align-items: flex-start; }
   .wrap { width: calc(100% - 36px); }
